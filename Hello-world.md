@@ -17,5 +17,14 @@
 　pip install flask
 
 ### 動かしてみる  
-home.py (ホームパイ)  
+　home.py (ホームパイ)  
+
+まとめてコミットしちゃったので最初だけ記載  
+from flask import Flask  
+app = Flask(__name__)  
+  
+@app.route('/')  
+def hello_world():  
+　　　return 'Hello World'
+
 
